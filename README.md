@@ -1,2 +1,2 @@
 # ByteBloom
-A simple software engineering project
+A simple software engineering project. 
